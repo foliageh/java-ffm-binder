@@ -1,1 +1,1 @@
-rootProject.name = "native-template"
+rootProject.name = "java-ffm-binder"
