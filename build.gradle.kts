@@ -39,6 +39,9 @@ tasks.test {
     systemProperty("example.library", exampleLibrary.absolutePath)
     jvmArgs(nativeAccess)
     useJUnitPlatform()
+    testLogging {
+        events("passed", "skipped", "failed")
+    }
 }
 
 tasks.named<JavaExec>("run") {
